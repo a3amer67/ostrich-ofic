@@ -1,0 +1,11 @@
+
+
+User-agent: *
+Sitemap: https://ostrich-ofic.odoo.com/sitemap.xml
+
+
+##############
+#   custom   #
+##############
+
+

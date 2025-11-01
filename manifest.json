@@ -1,0 +1,23 @@
+{
+  "name": "النعام للصناعات الغذائية",
+  "short_name": "النعام",
+  "description": "تطبيق النعام يساعد المبتدئين على دخول عالم تربية النعام ويعرض منتجات النعام ومميزات لحومه ومنتجاته المختلفة.",
+  "lang": "ar",
+  "start_url": "/index.html",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#ffffff",
+  "theme_color": "#228B22",
+  "icons": [
+    {
+      "src": "images/logo192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "images/logo512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
